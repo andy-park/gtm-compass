@@ -1,0 +1,5 @@
+# Launch to learn
+A beta is part of GTM, not an alternative to it. Choose the objective of a launch based on the evidence needed for the next decision: learning, commercial conversion, or both. If buyer segments, problem urgency, positioning or adoption are uncertain, a timeboxed learning-oriented beta may be more useful than broad promotion.
+Illustrative 90-day sequence: discover and segment; recruit and test; synthesize and plan. Overlap research and testing where practical. Define recruitment criteria, interview questions, behavioral evidence, commercial commitments, limitations and decision gates before execution. Build the longer-range marketing plan concurrently as a hypothesis, revising it with evidence.
+Counterpoint: if demand and delivery are already validated, delaying commercialization may waste opportunity. Consider paid pilots or parallel limited commercial tests. Do not equate beta feedback with market-wide demand or wait indefinitely for certainty.
+Exit decisions: proceed, narrow segment, revise offer, extend a specific test, or stop. Set context-specific thresholds, owners and review dates. Strong opinions, weakly held.
