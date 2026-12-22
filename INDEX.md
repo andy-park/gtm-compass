@@ -43,8 +43,3 @@ Start with [onboarding](START-HERE.md) and [AI instructions](AGENTS.md).
 - [Launch to learn](guides/launch-to-learn.md)
 - [Learning beta example](examples/learning-beta.md)
 - [Learning beta evaluation](evals/learning-beta.md)
-
-## Compatibility aliases
-- /gtm-challenge and /gtm-campaign-review → /gtm-audit (challenge or campaign mode)
-- /gtm-iterate → /gtm-review (iteration mode)
-- /gtm-brand-review → /gtm-asset-review (brand mode)
