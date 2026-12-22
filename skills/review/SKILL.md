@@ -1,15 +1,12 @@
 ---
 name: gtm-review
-description: Performance review for founders; use when baseline, period, targets, actuals, definitions need evaluation.
+description: Diagnose performance and decide how to improve, iterate or stop based on results.
 ---
-# Performance review
-## Objective and inputs
-Performance review adapted to startup stage. Required context: Baseline, period, targets, actuals, definitions. Ask for missing essential inputs; label unknowns.
+# Performance optimization
+Inputs: Baseline, period, targets, actuals, definitions, feedback and prior hypotheses. Ask for missing essentials.
 ## Workflow
-Check data quality and denominators; identify bottleneck; compare explanations; assign next tests and review dates.
+Check data quality and denominators; identify bottlenecks and compare explanations. Compare outcomes with predeclared criteria; revisit strategic assumptions and decide keep/adapt/stop. Sequence next experiments.
 ## Output
-KPI table, hypotheses, decisions. Include evidence versus assumptions, recommended choice, credible alternative, trade-offs, invalidation trigger, owner and review date.
-## Quality gate
-Do not infer causality from correlation. Strong opinions, weakly held: explain what would change your recommendation. Do not invent facts or take external actions. Adapt to constraints; founder owns decisions.
-## Related resources
-Read ../../AGENTS.md when available; use ../../INDEX.md for related guides and templates. This skill can also be used independently with the instructions above.
+KPI table, evidence versus assumptions, decision log, alternative and trade-offs, next test, owner, timing, success criteria and review trigger.
+## Gate
+Do not infer causality from correlation, optimize vanity metrics or invent facts. No external actions without approval. Founder owns decisions. Use AGENTS.md when available.
