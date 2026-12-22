@@ -18,6 +18,11 @@ Start with [onboarding](START-HERE.md) and [AI instructions](AGENTS.md).
 - /gtm-iterate: [Post-launch iteration](skills/iterate/SKILL.md)
 - /gtm-challenge: [Strategy challenge](skills/challenge/SKILL.md)
 
+- /gtm-opportunity: [Market opportunity assessment](skills/opportunity/SKILL.md)
+- /gtm-adoption: [Product adoption and growth](skills/adoption/SKILL.md)
+- /gtm-commercialize: [Product commercialization](skills/commercialize/SKILL.md)
+- /gtm-enablement: [Sales enablement](skills/enablement/SKILL.md)
+
 ## Guides
 - [Readiness](guides/readiness.md)
 - [Strategy vs tactics](guides/strategy-vs-tactics.md)
