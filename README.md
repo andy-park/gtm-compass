@@ -28,7 +28,7 @@ No software installation required. Access to external links and attached files d
 
 ## What's inside
 
-- 22 canonical skills (plus four compatibility aliases) for strategy, customer discovery, positioning, validation, launch, growth, and marketing review.
+- 22 skills for strategy, customer discovery, positioning, validation, launch, growth, and marketing review.
 - Six guides, a readiness diagnostic, and reusable working templates.
 - Fictional [examples](examples/founder.md) and [evaluation specifications](evals/README.md).
 
