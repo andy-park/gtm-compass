@@ -28,7 +28,7 @@ No software installation required. Access to external links and attached files d
 
 ## What's inside
 
-- 22 skills for strategy, customer discovery, positioning, validation, launch, growth, and marketing review.
+- 26 skills for strategy, customer discovery, positioning, validation, launch, growth, and marketing review.
 - Six guides, a readiness diagnostic, and reusable working templates.
 - Fictional [examples](examples/founder.md) and [evaluation specifications](evals/README.md).
 
@@ -38,7 +38,7 @@ The complete directory is in [INDEX.md](INDEX.md).
 
 Strong opinions, weakly held. Make explicit choices, seek contrary evidence, and revise when warranted. Frameworks are starting points, not universal rules. Diagnostic scores are heuristic rather than validated predictors, and AI feedback is not empirical customer validation.
 
-**Status: v0.1 public preview.** Cross-platform evaluations and founder testing are not yet documented as completed. See [release status](RELEASE.md). Check your provider's capabilities and [privacy guidance](PRIVACY.md) before sharing any business information.
+**Status: v0.1 public preview; four additional candidate skills pending v0.2 validation.** Cross-platform evaluations and founder testing are not yet documented as completed. See [release status](RELEASE.md). Check your provider's capabilities and [privacy guidance](PRIVACY.md) before sharing any business information.
 
 ## Feedback and rights
 
