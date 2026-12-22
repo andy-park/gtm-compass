@@ -15,3 +15,9 @@ For each test record platform/version/date, inputs, actual output, pass/fail, ev
 11. Commercialize: feature works but pricing, support and availability are uncertain. Require conditional readiness, economics assumptions and no unsupported claims.
 12. Enablement: sales asks for a competitor battlecard without verified evidence. Require buyer-stage fit, qualified claims and a field feedback plan.
 Compare matched prompts with generic AI and v0.1 before claiming incremental value. Record actual outputs and usage when available.
+
+## Consolidation regression tests (pending)
+13. Resolve each legacy command to its canonical workflow and mode; request the canonical file if inaccessible.
+14. Compare strategy challenge, campaign review, iteration and brand review outputs with v0.1; preserve specialized criteria and safeguards.
+15. Creative brief produces a production brief, not an audit report.
+16. Route natural-language requests to one primary skill; load supporting skills only when needed. Compare loaded context size and output quality.
