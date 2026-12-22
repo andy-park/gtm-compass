@@ -24,3 +24,6 @@ GTM Compass is an independent educational toolkit for founders and teams. This p
 4. Revise based on observed evidence and documented feedback before claiming broader validation.
 
 Rights are reserved; public preview does not imply an open-source or broad redistribution license. See [README.md](README.md).
+
+## Candidate expansion (not yet released)
+Four additional skills (opportunity, adoption, commercialize, enablement) are retained in the development tree. Overlapping workflows have been consolidated into 22 skills. The v0.1 release scope above is unchanged. Comparative evaluation is pending.

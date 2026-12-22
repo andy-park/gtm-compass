@@ -25,7 +25,7 @@ No coding or installation is required. Slash commands in [COMMANDS.md](COMMANDS.
 ## What should I choose?
 
 - New plan: use [/gtm-assess](skills/assess/SKILL.md) to assess readiness or [/gtm-discover](skills/discover/SKILL.md) to explore the problem.
-- Existing plan: use [/gtm-challenge](skills/challenge/SKILL.md) with a sanitized version of the plan.
+- Existing plan: use [/gtm-audit](skills/audit/SKILL.md) in challenge mode with a sanitized version of the plan.
 - Specific decision: choose the relevant skill from [INDEX.md](INDEX.md).
 
 Use approved AI tools, minimize sensitive information, and never commit confidential material to this repository. See [PRIVACY.md](PRIVACY.md).

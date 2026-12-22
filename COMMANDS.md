@@ -1,5 +1,2 @@
 # Commands
-These are prompt conventions, not executable software commands. Ask your AI to load the corresponding skill in [INDEX](INDEX.md). Confirm file access. /gtm-assess, /gtm-audit, /gtm-icp, /gtm-discover, /gtm-compete, /gtm-position, /gtm-validate, /gtm-price, /gtm-beta, /gtm-plan, /gtm-launch, /gtm-channel, /gtm-review, /gtm-iterate, /gtm-challenge
-
-## Verify
-/gtm-asset-review, /gtm-message-test, /gtm-campaign-review, /gtm-claims-check, /gtm-journey-review, /gtm-creative-brief, /gtm-brand-review
+Describe your problem naturally or use a prompt convention from [INDEX](INDEX.md). These are not executable software commands. Confirm file access. The index is the canonical command list.

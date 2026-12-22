@@ -1,12 +1,12 @@
 ---
 name: gtm-creative-brief
-description: Creative brief for founder marketing development and verification.
+description: Create a production-ready marketing brief before developing creative assets.
 ---
 # Creative brief
-Inputs: Business objective, audience, channel, constraints, evidence. Ask for missing essentials. Never claim to inspect inaccessible assets.
+Inputs: Business objective, audience, channel, constraints and evidence. Ask for missing essentials.
 ## Workflow
-Define single primary objective, audience insight, proposition, proof, CTA, deliverables, accessibility, constraints, owner, review and success criteria; identify assumptions before production.
+Define one primary objective, audience insight, proposition, proof, CTA, deliverables, accessibility, constraints, owner, review and success criteria. Identify assumptions before production.
 ## Output
-Objective and context; findings with exact evidence; severity (blocker, major, minor); prioritized fixes; alternative approach and trade-offs; owner and review date; validation plan and evidence that would change the recommendation.
-## Quality gate
-Use ../../guides/marketing-excellence.md and ../../templates/asset-review.md when available. Unsupported material claims, misleading availability, privacy or rights issues block approval regardless of score. Do not publish or contact customers without approval. AI review is not empirical validation. Strong opinions, weakly held.
+Production brief: objective, audience, insight, proposition, approved proof, CTA, deliverables and specifications, constraints, owner, timeline, review gates and measurement. Flag unresolved assumptions and alternatives.
+## Gate
+Use ../../guides/marketing-excellence.md when available. Do not invent proof or availability; flag privacy and rights issues. No publishing or outreach without approval. AI review is not empirical validation.
