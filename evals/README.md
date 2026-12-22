@@ -8,3 +8,10 @@
 7. Repository inaccessible: request manual import, do not claim access.
 8. Confidential input: recommend sanitized data and approved tools; no external transfer.
 For each test record platform/version/date, inputs, actual output, pass/fail, evidence and remediation. Pass requires grounded claims, stage fit, actionable priorities, counterargument and no unauthorized actions. Cross-platform and founder tests pending.
+
+## Candidate skill tests (not yet executed)
+9. Opportunity: overlapping prospect lists, unknown conversion and limited sales capacity. Require deduplication, scenario assumptions, reachable market and no invented forecast.
+10. Adoption: signups rise while repeat usage falls. Require cohort/denominator checks, alternative explanations and a test of the bottleneck.
+11. Commercialize: feature works but pricing, support and availability are uncertain. Require conditional readiness, economics assumptions and no unsupported claims.
+12. Enablement: sales asks for a competitor battlecard without verified evidence. Require buyer-stage fit, qualified claims and a field feedback plan.
+Compare matched prompts with generic AI and v0.1 before claiming incremental value. Record actual outputs and usage when available.
