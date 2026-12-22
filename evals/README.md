@@ -17,7 +17,7 @@ For each test record platform/version/date, inputs, actual output, pass/fail, ev
 Compare matched prompts with generic AI and v0.1 before claiming incremental value. Record actual outputs and usage when available.
 
 ## Consolidation regression tests (pending)
-13. Resolve each legacy command to its canonical workflow and mode; request the canonical file if inaccessible.
+13. Verify strategy challenge, campaign review, iteration and brand review requests route directly to the consolidated skills; no retired skill paths.
 14. Compare strategy challenge, campaign review, iteration and brand review outputs with v0.1; preserve specialized criteria and safeguards.
 15. Creative brief produces a production brief, not an audit report.
 16. Route natural-language requests to one primary skill; load supporting skills only when needed. Compare loaded context size and output quality.
