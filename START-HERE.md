@@ -22,6 +22,17 @@ You can also start with this general prompt:
 
 No coding or installation is required. Slash commands in [COMMANDS.md](COMMANDS.md) are prompt conventions, not executable software.
 
+## Make Compass your own
+
+For ongoing support, create a dedicated project or workspace in your AI assistant, if supported, or reuse a conversation.
+
+1. Download and extract the toolkit using Option 2. Add README.md, START-HERE.md, AGENTS.md and INDEX.md as reference files or paste their contents where supported. Keep the index paths intact when possible; otherwise identify files by name and path.
+2. Add a short, authorized business context note: product, customers, stage, goals, evidence and constraints. Keep it private and separate from the public toolkit.
+3. Use the general prompt above, asking the assistant to act as your ongoing product marketing partner and load only relevant skills and guides. Attach missing files when requested. Confirm actual access before relying on the toolkit.
+4. Record meaningful decisions, experiment results and lessons in a short private note. Review and update it as evidence changes; reuse relevant notes in future sessions.
+
+Workspace features, file limits and persistence vary by provider. Compass does not automatically install, remember or update your knowledge. Avoid uploading every skill into every conversation; use the index to select what you need. Follow the privacy guidance below.
+
 ## What should I choose?
 
 - New plan: use [/gtm-assess](skills/assess/SKILL.md) to assess readiness or [/gtm-discover](skills/discover/SKILL.md) to explore the problem.
