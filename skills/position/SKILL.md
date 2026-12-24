@@ -8,7 +8,7 @@ Positioning and messaging adapted to startup stage. Required context: ICP, probl
 ## Workflow
 Choose category and differentiated value; map claims to evidence; test comprehension and relevance against alternative messages.
 ## Output
-Positioning statement, message hierarchy, proof table. Apply shared decision-output requirements in AGENTS.md; if unavailable, include evidence, assumptions, alternative, trade-offs, invalidation trigger, owner and review date.
+Positioning statement, message hierarchy, proof table. Follow AGENTS.md; standalone: evidence vs assumptions, choice, alternative, trade-offs, invalidation trigger, owner and review date.
 ## Quality gate
 Do not claim unsupported superiority. Do not invent facts or take external actions. Adapt to constraints; founder owns decisions.
 ## Related resources
