@@ -26,6 +26,9 @@ Start with [onboarding](START-HERE.md) and [AI instructions](AGENTS.md).
 - /gtm-enablement: [Sales enablement](skills/enablement/SKILL.md)
 - /gtm-creative-brief: [Creative brief](skills/creative-brief/SKILL.md)
 
+- /gtm-event: [Strategic events and launch activation](skills/event/SKILL.md)
+- /gtm-content: [Content strategy and governance](skills/content/SKILL.md)
+
 ## Optimize
 - /gtm-adoption: [Product adoption and growth](skills/adoption/SKILL.md)
 - /gtm-review: [Performance optimization](skills/review/SKILL.md)
