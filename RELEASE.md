@@ -4,7 +4,7 @@ GTM Compass is an independent educational toolkit for founders and teams. This p
 
 ## Scope
 
-- 22 skills and six guides
+- 24 skills and six guides in the current public preview on `main`
 - Readiness diagnostic and working templates
 - Marketing Excellence review rubric
 - Fictional founder examples, including a learning-oriented beta
@@ -25,5 +25,5 @@ GTM Compass is an independent educational toolkit for founders and teams. This p
 
 Rights are reserved; public preview does not imply an open-source or broad redistribution license. See [README.md](README.md).
 
-## Candidate expansion (not yet released)
-Six additional capabilities (opportunity, adoption, commercialize, enablement, event, content) are retained in the development tree. The candidate contains 24 skills after earlier consolidations. The v0.1 release scope above is unchanged. Comparative evaluation is pending.
+## Candidate v0.2 expansion (available in preview, validation pending)
+The current preview includes opportunity, adoption, commercialize, enablement, event and content capabilities after earlier consolidations. No validated v0.2 release is claimed. [Comparative evaluation](evals/comparative-baseline.md) is pending.
