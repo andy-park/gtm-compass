@@ -1,6 +1,6 @@
 # Skill and guide index
 
-Start with [onboarding](START-HERE.md) and [AI instructions](AGENTS.md). Choose by the user's decision, not a mandatory sequence. Load one primary skill; use supporting skills only for distinct unresolved questions.
+Start with [onboarding](START-HERE.md) and [AI instructions](AGENTS.md).
 
 ## Understand
 - /gtm-assess: [Readiness diagnostic](skills/assess/SKILL.md)
@@ -36,7 +36,7 @@ Start with [onboarding](START-HERE.md) and [AI instructions](AGENTS.md). Choose 
 - /gtm-asset-review: [Asset and brand review](skills/asset-review/SKILL.md)
 - /gtm-claims-check: [Claims verification](skills/claims-check/SKILL.md)
 
-## Guides and resources
+## Guides
 - [Readiness](guides/readiness.md)
 - [Strategy vs tactics](guides/strategy-vs-tactics.md)
 - [Validation](guides/validate-before-scaling.md)
