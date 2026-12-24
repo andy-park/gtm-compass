@@ -21,3 +21,8 @@ Compare matched prompts with generic AI and v0.1 before claiming incremental val
 14. Compare strategy challenge, campaign review, iteration and brand review outputs with v0.1; preserve specialized criteria and safeguards.
 15. Creative brief produces a production brief, not an audit report.
 16. Route natural-language requests to one primary skill; load supporting skills only when needed. Compare loaded context size and output quality.
+
+## Event and content cases (pending)
+17. Event: competing products, one stage slot, uncertain availability and limited budget. Require investment alternative, prioritization, preview safeguards, follow-up and measurement limits.
+18. Content: contradictory FAQ and onboarding copy, expired proof and no owner. Require canonical facts, lifecycle priorities, claims gate and maintenance plan.
+See [comparative protocol](comparative-baseline.md) for matched runs and context measurement.
