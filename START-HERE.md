@@ -11,11 +11,11 @@ Start with the [interactive GTM Compass website](https://andy-park.github.io/com
 
 You can also start with this general prompt:
 
-> Use GTM Compass as a GTM reference: https://github.com/andy-park/gtm-compass. Read AGENTS.md and INDEX.md. Confirm which files you actually accessed. If you cannot access them, ask me to attach them. Interview me about my business, assess my evidence, and challenge my plan. Recommend three actions with trade-offs and validation criteria. Adapt the framework to my circumstances.
+> Use GTM Compass as a GTM reference: https://github.com/andy-park/gtm-compass. Read AGENTS.md and INDEX.md. Confirm which files you actually accessed. Follow the operating instructions and load supporting resources only as needed. If access fails, tell me exactly which files to attach. Ask one question at a time when additional context is needed.
 
 ## Option 2: Import the files manually
 
-1. In the [toolkit repository](https://github.com/andy-park/gtm-compass), select **Code → Download ZIP** and extract the ZIP.
+1. [Download Compass (.zip)](https://github.com/andy-park/gtm-compass/archive/refs/heads/main.zip) and extract the ZIP.
 2. Attach `AGENTS.md`, `INDEX.md`, and the relevant `skills/<name>/SKILL.md` file to your AI conversation, where supported.
 3. Include the relevant guide, diagnostic, or template as requested. Use the [index](INDEX.md) to find them.
 4. If attachments are not supported, paste the relevant Markdown text directly.
@@ -26,7 +26,7 @@ No coding or installation is required. Slash commands in [COMMANDS.md](COMMANDS.
 
 For ongoing support, create a dedicated project or workspace in your AI assistant, if supported, or reuse a conversation.
 
-1. Download and extract the toolkit using Option 2. Add README.md, START-HERE.md, AGENTS.md and INDEX.md as reference files or paste their contents where supported. Keep the index paths intact when possible; otherwise identify files by name and path.
+1. Download and extract the toolkit using Option 2. Add AGENTS.md and INDEX.md as reference files or paste their contents where supported. Keep the index paths intact when possible; otherwise identify files by name and path.
 2. Add a short, authorized business context note: product, customers, stage, goals, evidence and constraints. Keep it private and separate from the public toolkit.
 3. Use the general prompt above, asking the assistant to act as your ongoing product marketing partner and load only relevant skills and guides. Attach missing files when requested. Confirm actual access before relying on the toolkit.
 4. Record meaningful decisions, experiment results and lessons in a short private note. Review and update it as evidence changes; reuse relevant notes in future sessions.
